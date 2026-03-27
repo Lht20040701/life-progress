@@ -12,6 +12,12 @@ export interface LifeConfig {
   periods: LifePeriod[];
 }
 
+export interface DayDecoration {
+  specialDescription?: string;
+  colorOverride?: string;
+  emoji?: string;
+}
+
 export interface LifeSummary {
   birthDate: Date;
   today: Date;
@@ -31,3 +37,14 @@ export interface DayCell {
 }
 
 export type PeriodState = 'past' | 'current' | 'future';
+
+export interface PeriodCardEntry {
+  period: LifePeriod;
+  state: PeriodState;
+  coveredDays: number;
+}
+
+export interface SidebarStat {
+  label: string;
+  value: string;
+}
